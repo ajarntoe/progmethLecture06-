@@ -5,6 +5,7 @@ class SleepThread extends Thread {
 		try {
 			sleep(1);
 		} catch (InterruptedException e) {
+
 		}
 	}
 }
